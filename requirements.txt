@@ -1,0 +1,15 @@
+# Python 3.12
+pandas==3.1.1
+numpy==2.5.5
+openpyxl==3.1.5
+pyarrow==26.0.1
+pytest==9.2.0
+# Decision tool
+streamlit==1.67.0
+altair==6.3.0
+# Forecasting models (LightGBM, Chronos)
+lightgbm==4.7.0
+chronos-forecasting==2.3.2
+torch==2.15.0
+# Statistics: accuracy tests (Diebold-Mariano and Christoffersen p-values)
+scipy==1.18.1

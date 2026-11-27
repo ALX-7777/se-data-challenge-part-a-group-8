@@ -1,0 +1,31 @@
+# Look of the decision tool (and of any Streamlit app run from the repository root).
+# Light only, a green accent, Streamlit's built-in fonts (nothing downloaded: works offline).
+
+[client]
+toolbarMode = "viewer"  # hide the developer "Deploy" button and options; keep the "running" indicator
+
+[theme]
+base = "light"
+primaryColor = "#15803D"
+linkColor = "#15803D"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F5F8F6"
+textColor = "#111827"
+borderColor = "#DDE5E0"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "8px"
+buttonRadius = "8px"
+font = "sans-serif"
+headingFontWeights = [700, 700, 600, 600, 600, 600]
+greenColor = "#15803D"
+chartCategoricalColors = ["#15803D", "#0E7490", "#B45309", "#6B7280", "#7C3AED", "#DC2626", "#65A30D"]
+dataframeBorderColor = "#DDE5E0"
+dataframeHeaderBackgroundColor = "#F5F8F6"
+
+[theme.sidebar]
+backgroundColor = "#EEF5F0"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#111827"
+borderColor = "#D3DED7"
+primaryColor = "#15803D"

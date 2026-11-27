@@ -1,0 +1,8 @@
+# Same line endings in the repo on every OS
+* text=auto
+
+# Binary files: never touch their bytes
+*.png binary
+*.parquet binary
+*.xlsx binary
+*.pdf binary

@@ -1,0 +1,75 @@
+# ---- Data: never commit (confidential / licensed) ----
+/data/
+/raw/
+/external/
+*.zip
+*.csv
+*.tsv
+*.xlsx
+*.xlsm
+*.xls
+*.parquet
+*.feather
+*.pkl
+*.pickle
+*.json.gz
+*.h5
+*.hdf5
+*.db
+*.sqlite
+
+# Challenge documents (confidential)
+*.pdf
+*.docx
+*.pptx
+
+# Local notes, free-text files and notebooks (README.md and requirements.txt stay tracked)
+/*.md
+!/README.md
+*.txt
+!/requirements.txt
+*.ipynb
+
+# AI assistant settings and local instructions
+CLAUDE.md
+CLAUDE.local.md
+.claude/
+
+# Generated outputs (only the official forecast CSV may be committed)
+/outputs/*
+!/outputs/*_forecast_*.csv
+/results/
+# Reports quote the confidential BOM: written by the run, never committed
+/reports/
+# saved model files only (root folder); code in src/models/ stays tracked
+/models/
+*.joblib
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv*/
+venv/
+/env/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+/build/
+/dist/
+
+# ---- Secrets / env ----
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+id_rsa*
+.netrc
+
+# ---- OS / editors ----
+.DS_Store
+desktop.ini
+.vscode/
+.idea/

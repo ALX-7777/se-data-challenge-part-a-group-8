@@ -1,0 +1,58 @@
+team_id,target_type,target_id,region,origin_month,horizon_m,target_month,unit,p10,p50,p90,model_name,ai_tools
+team_08,material,D01,EU,2026-09,3,2026-12,EUR/t,11576.6255,12751.6551,14500.1762,rw_month_end+model,claude-code
+team_08,material,D01,EU,2026-09,6,2027-03,EUR/t,11157.416,12751.6551,15605.2677,rw_month_end+model,claude-code
+team_08,material,D01,EU,2026-09,9,2027-06,EUR/t,10977.8695,12751.6551,16452.5444,rw_month_end+model,claude-code
+team_08,material,D02,EU,2026-09,3,2026-12,EUR/t,2538.57,2828.8285,3154.0488,rw_month_end+model,claude-code
+team_08,material,D02,EU,2026-09,6,2027-03,EUR/t,2445.6651,2828.8285,3421.7013,rw_month_end+model,claude-code
+team_08,material,D02,EU,2026-09,9,2027-06,EUR/t,2367.8548,2828.8285,3609.6495,rw_month_end+model,claude-code
+team_08,material,S07,EU,2026-09,3,2026-12,index (origin=100),95.1738,101.8758,110.7578,pass_through_plus_long+model,claude-code
+team_08,material,S07,EU,2026-09,6,2027-03,index (origin=100),92.2881,101.8758,117.3877,pass_through_plus_long+model,claude-code
+team_08,material,S07,EU,2026-09,9,2027-06,index (origin=100),91.9653,101.8758,123.6313,pass_through_plus_long+model,claude-code
+team_08,material,S08,EU,2026-09,3,2026-12,index (origin=100),97.532,100.2935,103.2412,pass_through_plus_long+model,claude-code
+team_08,material,S08,EU,2026-09,6,2027-03,index (origin=100),95.087,100.2935,108.4388,pass_through_plus_long+model,claude-code
+team_08,material,S08,EU,2026-09,9,2027-06,index (origin=100),91.9779,100.2935,114.2914,pass_through_plus_long+model,claude-code
+team_08,material,S09,EU,2026-09,3,2026-12,index (origin=100),99.0188,101.9051,106.005,pass_through_plus_long+model,claude-code
+team_08,material,S09,EU,2026-09,6,2027-03,index (origin=100),96.2668,101.9051,113.0351,pass_through_plus_long+model,claude-code
+team_08,material,S09,EU,2026-09,9,2027-06,index (origin=100),95.2691,101.9051,120.6821,pass_through_plus_long+model,claude-code
+team_08,material,S10,EU,2026-09,3,2026-12,index (origin=100),99.1552,102.129,105.4748,pass_through_plus_long+model,claude-code
+team_08,material,S10,EU,2026-09,6,2027-03,index (origin=100),97.8957,102.129,114.2771,pass_through_plus_long+model,claude-code
+team_08,material,S10,EU,2026-09,9,2027-06,index (origin=100),96.3435,102.129,123.6206,pass_through_plus_long+model,claude-code
+team_08,material,S11,EU,2026-09,3,2026-12,index (origin=100),99.6171,102.3631,106.8909,pass_through_plus_long+model,claude-code
+team_08,material,S11,EU,2026-09,6,2027-03,index (origin=100),97.0813,102.3631,110.8016,pass_through_plus_long+model,claude-code
+team_08,material,S11,EU,2026-09,9,2027-06,index (origin=100),93.9656,102.3631,115.4317,pass_through_plus_long+model,claude-code
+team_08,material,L01,EU,2026-09,3,2026-12,EUR/t,782.3015,855.0,998.9195,rw_month_end+model,claude-code
+team_08,material,L01,EU,2026-09,6,2027-03,EUR/t,755.5333,855.0,1081.8045,rw_month_end+model,claude-code
+team_08,material,L01,EU,2026-09,9,2027-06,EUR/t,751.5389,855.0,1127.5657,rw_month_end+model,claude-code
+team_08,material,L02,EU,2026-09,3,2026-12,EUR/t,2416.545,2656.8835,3021.1718,stainless_nowcast+model,claude-code
+team_08,material,L02,EU,2026-09,6,2027-03,EUR/t,2329.616,2728.0,3726.4263,random_walk+model,claude-code
+team_08,material,L02,EU,2026-09,9,2027-06,EUR/t,2182.2824,2728.0,4224.8416,random_walk+model,claude-code
+team_08,material,L03,EU,2026-09,3,2026-12,EUR/t,802.1554,887.0,1027.5366,rw_month_end+model,claude-code
+team_08,material,L03,EU,2026-09,6,2027-03,EUR/t,795.1269,887.0,1098.1311,rw_month_end+model,claude-code
+team_08,material,L03,EU,2026-09,9,2027-06,EUR/t,782.0072,887.0,1180.7457,rw_month_end+model,claude-code
+team_08,material,S01,WW,2026-09,3,2026-12,index (origin=100),89.2749,100.025,115.2422,rw_month_end+model,claude-code
+team_08,material,S01,WW,2026-09,6,2027-03,index (origin=100),84.6717,100.025,124.9814,rw_month_end+model,claude-code
+team_08,material,S01,WW,2026-09,9,2027-06,index (origin=100),80.4831,100.025,133.1207,rw_month_end+model,claude-code
+team_08,material,S02,WW,2026-09,3,2026-12,index (origin=100),87.0217,97.7778,109.3868,rw_month_end+model,claude-code
+team_08,material,S02,WW,2026-09,6,2027-03,index (origin=100),81.9679,97.7778,117.1056,rw_month_end+model,claude-code
+team_08,material,S02,WW,2026-09,9,2027-06,index (origin=100),79.3227,97.7778,126.1237,rw_month_end+model,claude-code
+team_08,material,S03,WW,2026-09,3,2026-12,index (origin=100),81.488,97.2477,116.6088,rw_month_end+model,claude-code
+team_08,material,S03,WW,2026-09,6,2027-03,index (origin=100),72.3805,97.2477,126.9622,rw_month_end+model,claude-code
+team_08,material,S03,WW,2026-09,9,2027-06,index (origin=100),68.5433,97.2477,136.8236,rw_month_end+model,claude-code
+team_08,material,S04,WW,2026-09,3,2026-12,index (origin=100),81.5367,100.0,123.9363,random_walk+model,claude-code
+team_08,material,S04,WW,2026-09,6,2027-03,index (origin=100),77.6088,100.0,134.7003,random_walk+model,claude-code
+team_08,material,S04,WW,2026-09,9,2027-06,index (origin=100),74.4485,100.0,146.205,random_walk+model,claude-code
+team_08,material,S05,WW,2026-09,3,2026-12,index (origin=100),82.7612,98.3654,110.3732,rw_month_end+model,claude-code
+team_08,material,S05,WW,2026-09,6,2027-03,index (origin=100),75.3997,98.3654,120.7967,rw_month_end+model,claude-code
+team_08,material,S05,WW,2026-09,9,2027-06,index (origin=100),74.6508,98.3654,128.7982,rw_month_end+model,claude-code
+team_08,material,S12,WW,2026-09,3,2026-12,index (origin=100),98.0737,105.0843,111.3726,pass_through_plus_long+model,claude-code
+team_08,material,S12,WW,2026-09,6,2027-03,index (origin=100),95.6678,105.0843,119.5918,pass_through_plus_long+model,claude-code
+team_08,material,S12,WW,2026-09,9,2027-06,index (origin=100),92.9758,105.0843,126.1966,pass_through_plus_long+model,claude-code
+team_08,material,S13,WW,2026-09,3,2026-12,index (origin=100),97.5498,101.5643,106.5252,pass_through_plus_long+model,claude-code
+team_08,material,S13,WW,2026-09,6,2027-03,index (origin=100),94.8228,101.5643,108.7173,pass_through_plus_long+model,claude-code
+team_08,material,S13,WW,2026-09,9,2027-06,index (origin=100),93.1035,101.5643,110.9693,pass_through_plus_long+model,claude-code
+team_08,bom_index,RM6_NE_IQI_433520,EU,2026-09,3,2026-12,index (origin=100),93.955,100.7968,108.9161,rw_month_end+model,claude-code
+team_08,bom_index,RM6_NE_IQI_433520,EU,2026-09,6,2027-03,index (origin=100),92.7949,100.7968,118.9589,rw_month_end+model,claude-code
+team_08,bom_index,RM6_NE_IQI_433520,EU,2026-09,9,2027-06,index (origin=100),91.2573,100.7968,128.7441,rw_month_end+model,claude-code
+team_08,bom_index,RM_AIRSET_IIQ_24KV_IEC,EU,2026-09,3,2026-12,index (origin=100),95.4697,100.5964,107.9267,rw_month_end+model,claude-code
+team_08,bom_index,RM_AIRSET_IIQ_24KV_IEC,EU,2026-09,6,2027-03,index (origin=100),93.6836,100.5964,116.5822,rw_month_end+model,claude-code
+team_08,bom_index,RM_AIRSET_IIQ_24KV_IEC,EU,2026-09,9,2027-06,index (origin=100),91.4111,100.5964,125.1035,rw_month_end+model,claude-code

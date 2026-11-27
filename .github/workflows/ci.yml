@@ -1,0 +1,48 @@
+# Continuous integration: tests + forecast CSV check on every push and pull request.
+#
+# The challenge data is confidential / licensed and is NOT in the repository, so CI
+# cannot rebuild the forecasts. It runs every test that does not need data (leakage
+# guards, metrics, quote rules, CSV validator), validates the committed forecast CSV
+# (generated locally with `python -m src.run`) and uploads it as an artifact.
+
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install pinned dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run tests (data-dependent tests skip themselves)
+        run: python -m pytest -v
+
+      - name: Validate the committed forecast CSV
+        run: |
+          files=$(ls outputs/*_forecast_*.csv 2>/dev/null || true)
+          if [ -z "$files" ]; then
+            echo "No forecast CSV committed yet - skipping validation."
+          else
+            for f in $files; do python -m src.submission "$f"; done
+          fi
+
+      - name: Upload the forecast CSV as an artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: forecast-csv
+          path: outputs/*_forecast_*.csv
+          if-no-files-found: warn
