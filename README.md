@@ -73,6 +73,24 @@ The panel tests rebuild the panel in memory from `data/raw/` with the current co
 
 Key settings are in `config.py`: `ORIGIN = "2026-09"`, `ALLOW_POST_ORIGIN_DATA = False`, `BOM_VERSION = "xlsx_20nov"`.
 
+## Start the decision tool
+
+The decision tool is a local web page that turns the forecasts into an offer: the price to quote, how long the price can stay firm, the indexation trigger, the cost outlook, hedging and stress tests.
+
+1. Once: set up the environment (Setup), copy the challenge files into `data/raw/` (Data), then download the public data and build the tool's data with `python -m src.run` (Run). The run writes `data/processed/`, which the tool reads; run it again after new data.
+2. Start it from the repository folder:
+
+   ```bash
+   .venv\Scripts\python -m streamlit run streamlit_app.py --server.address localhost   # Windows
+   .venv/bin/python -m streamlit run streamlit_app.py --server.address localhost       # macOS / Linux
+   ```
+
+   The tool opens in your browser after a few seconds. If it does not, open the address printed in the terminal (normally http://localhost:8501). The first time, Streamlit may ask for an email in the terminal: press Enter to skip.
+3. Use it: the left panel holds the choices (product, fixed-price period, raw-material scenario, standard or stress ranges, and the business settings: selling price, margin tolerance, buffer cap), and they apply to every tab. The tabs go from the answer to the detail: **Quote**, **Cost outlook**, **Hedging**, **Stress tests**, **Assumptions & method**. The Quote tab can download a one-page quote sheet.
+4. Stop it with Ctrl+C in the terminal, or close the terminal window.
+
+If the page says "No forecasts found", run `python -m src.run` first. `--server.address localhost` keeps the tool on your computer: it reads confidential data, so never deploy it online.
+
 ## Approach
 
 1. **Data layer** (`src/data/`): one monthly panel (month start), USD converted to EUR with the ECB rate, cut at the origin **2026-09** (`config.ALLOW_POST_ORIGIN_DATA = False`). Every fix is in `reports/data_quality_log.md`.
