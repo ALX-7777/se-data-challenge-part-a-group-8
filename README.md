@@ -1,4 +1,6 @@
-# X-HEC x Schneider Electric Data Challenge 2026
+# X-HEC x Schneider Electric Data Challenge 2026: Group 8
+
+**Group 8:** Ryan Balech, Alix Bernal, Romaissae Melhaoui, Anaïs Storp.
 
 Raw-material (RM) price forecasting engine. It produces +3 / +6 / +9 month P10 / P50 / P90 forecasts of every priceable BOM material proxy and rolls them into cost-weighted BOM indices for **RM6 NE-IQI** (SF6) and **RM AirSeT** (SF6-free). It then turns the outlook into ETO quote rules: price adjustment, risk buffer, indexation trigger and quote validity, under downside / baseline / upside RM scenarios.
 
